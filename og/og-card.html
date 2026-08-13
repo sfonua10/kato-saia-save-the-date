@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+  OG card render source — 1200x630.
+  This is NOT part of the live site. It exists so assets/og-image.jpg can be regenerated
+  if the date, venue or photo ever change. Render it with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+      --headless=new --disable-gpu --hide-scrollbars \
+      --force-device-scale-factor=2 --window-size=1200,630 \
+      --virtual-time-budget=8000 \
+      --screenshot=og/og-2x.png "file://$PWD/og/og-card.html"
+
+  Palette and type are lifted from "Kato and Siosaia.dc.html" so the card and the page agree.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Parisienne&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #2C1D14;
+  }
+
+  .card {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: #EFE6D9;
+  }
+
+  .card__photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Cover-scale is 1200/1428 ~= 0.84, so the 1428x1100 source renders 1200x924 and
+       294px get cropped vertically. 30% trades a little headroom for enough bench and
+       floor at the bottom to seat the type on, without clipping either head. */
+    object-position: 50% 30%;
+    display: block;
+  }
+
+  /* Adapted from the page's own hero scrim (line 180), re-weighted toward the bottom
+     because the type block sits low rather than spanning the full height. Kept light
+     across the middle so the couple and the warm gallery light still read as a photo. */
+  .card__scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg,
+        rgba(44,29,20,.46) 0%,
+        rgba(44,29,20,.13) 15%,
+        rgba(44,29,20,.04) 33%,
+        rgba(44,29,20,.22) 46%,
+        rgba(44,29,20,.64) 58%,
+        rgba(44,29,20,.89) 70%,
+        rgba(44,29,20,.97) 84%,
+        rgba(44,29,20,.99) 100%);
+  }
+
+  /* Slight corner vignette so the photo settles into the dark ground. */
+  .card__vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(120% 90% at 50% 34%, rgba(44,29,20,0) 40%, rgba(36,23,16,.55) 100%);
+  }
+
+  .card__content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0 64px 52px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Letter-spacing appends a trailing space to the last glyph; the negative right
+     margin pulls it back so the line is optically centred, not mathematically. */
+  .eyebrow {
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: .44em;
+    margin-right: -.44em;
+    text-transform: uppercase;
+    color: rgba(239,230,217,.72);
+  }
+
+  .names {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 26px;
+    margin-top: 26px;
+  }
+
+  .names__name {
+    font-size: 68px;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: .24em;
+    margin-right: -.24em;
+    text-transform: uppercase;
+  }
+
+  .names__and {
+    font-family: 'Parisienne', cursive;
+    font-size: 52px;
+    line-height: 1;
+    color: #C9A87C;
+    text-transform: none;
+  }
+
+  .rule {
+    width: 88px;
+    height: 1px;
+    background: rgba(239,230,217,.35);
+    margin: 30px 0 0;
+  }
+
+  .date {
+    font-size: 25px;
+    letter-spacing: .4em;
+    margin-right: -.4em;
+    text-transform: uppercase;
+    color: rgba(239,230,217,.85);
+    margin-top: 28px;
+  }
+
+  .place {
+    font-size: 18px;
+    letter-spacing: .3em;
+    margin-right: -.3em;
+    text-transform: uppercase;
+    color: rgba(239,230,217,.6);
+    margin-top: 16px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img class="card__photo" src="../assets/couple-color-crop.jpg" alt="" />
+    <div class="card__vignette"></div>
+    <div class="card__scrim"></div>
+
+    <div class="card__content">
+      <div class="eyebrow">Save the date</div>
+      <div class="names">
+        <span class="names__name">Kato</span>
+        <span class="names__and">and</span>
+        <span class="names__name">Siosaia</span>
+      </div>
+      <div class="rule"></div>
+      <div class="date">09 &middot; 26 &middot; 2026</div>
+      <div class="place">Springville, Utah</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.thumbnail
+
+# Stale 1.6MB self-contained export of an older revision of the page.
+# Kept out of the public repo because it still contains the RSVP phone number
+# in plain text. Regenerate it from index.html if you need a shareable single file.
+Kato-and-Siosaia-share.html
+
+# Original photo dump: byte-identical duplicates of assets/ plus two screenshots.
+uploads/
+
+# Scan of the printed invitation. Not used by the page, and it has the RSVP phone
+# number printed on it. Still on disk locally, just not published.
+assets/invitation-card.jpg
+
+# Intermediate renders from og/og-card.html. Only the final assets/og-image.jpg
+# is committed; these are regenerated on demand.
+og/og-2x.png
+og/og-1200.png
+og/preview-*.png

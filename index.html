@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Link-preview metadata.
+     These MUST live here in the static <head>, not inside <helmet> below: support.js
+     injects <helmet> contents at runtime with JavaScript, and social crawlers
+     (iMessage, Slack, Facebook, X) don't execute JS, so they'd never see them. -->
+
+<title>Kato &amp; Siosaia &mdash; Save the Date &middot; September 26, 2026</title>
+<meta name="description" content="Kato Haupeakui and Siosaia Fonua joyfully invite you to celebrate their marriage. September 26, 2026 at the Springville Art Museum in Springville, Utah." />
+<link rel="canonical" href="https://sfonua10.github.io/kato-saia-save-the-date/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Kato &amp; Siosaia" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Kato &amp; Siosaia — Save the Date · September 26, 2026" />
+<meta property="og:description" content="Kato Haupeakui and Siosaia Fonua joyfully invite you to celebrate their marriage. September 26, 2026 at the Springville Art Museum in Springville, Utah." />
+<meta property="og:url" content="https://sfonua10.github.io/kato-saia-save-the-date/" />
+<meta property="og:image" content="https://sfonua10.github.io/kato-saia-save-the-date/assets/og-image.jpg" />
+<!-- Declaring the dimensions lets crawlers reserve the large-card layout on first
+     fetch, instead of falling back to a small thumbnail while they measure the file. -->
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:alt" content="Kato and Siosaia sitting together on a bench in the Springville Art Museum gallery, with the words Save the Date and the date 09 · 26 · 2026." />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kato &amp; Siosaia — Save the Date · September 26, 2026" />
+<meta name="twitter:description" content="Kato Haupeakui and Siosaia Fonua joyfully invite you to celebrate their marriage. September 26, 2026 at the Springville Art Museum in Springville, Utah." />
+<meta name="twitter:image" content="https://sfonua10.github.io/kato-saia-save-the-date/assets/og-image.jpg" />
+<meta name="twitter:image:alt" content="Kato and Siosaia sitting together on a bench in the Springville Art Museum gallery, with the words Save the Date and the date 09 · 26 · 2026." />
+
+<meta name="theme-color" content="#2C1D14" />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Parisienne&display=swap" rel="stylesheet" />
+<style>
+  html, body { margin:0; padding:0; background:#2C1D14; }
+  * { box-sizing:border-box; }
+  a { color:#EFE6D9; text-decoration:none; }
+  a:hover { color:#C9A87C; }
+  @keyframes riseIn { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+  @keyframes bob { 0%,100% { transform:translateY(0); opacity:.55; } 50% { transform:translateY(7px); opacity:1; } }
+</style>
+</helmet>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#2C1D14"/><text x="50" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="2" fill="#C9A87C">K&amp;S</text></svg></template>
+<div style="background:#2C1D14; color:#EFE6D9; font-family:'Cormorant Garamond', Georgia, serif; overflow-x:hidden">
+
+  <div onClick="{{ openEnvelope }}" style="position:fixed; inset:0; z-index:90; display:{{ introDisplay }}; opacity:{{ introOpacity }}; transition:opacity 1.4s ease; cursor:pointer; overflow:hidden; background:#241710; perspective:1800px">
+    <div style="position:absolute; inset:0; background:radial-gradient(130% 95% at 50% 38%, #3E2A1C 0%, #33220F 0%, #33221A 52%, #241710 100%); opacity:{{ envelopeOpacity }}; transition:opacity 1.1s ease"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(255,238,210,.05), rgba(0,0,0,.22)); clip-path:polygon(0 100%, 50% 44%, 100% 100%); opacity:{{ envelopeOpacity }}; transition:opacity 1.1s ease"></div>
+      <div style="position:absolute; inset:0; z-index:3; clip-path:{{ cardClip }}; transition:clip-path 1.9s cubic-bezier(.45,.02,.14,1)">
+        <div style="position:absolute; left:50%; top:50%; width:min(66vw,340px); height:min(72vh,460px); background:linear-gradient(180deg,#F7F1E6,#EDE2D0); color:#2C1D14; box-shadow:0 30px 70px rgba(0,0,0,.5); display:flex; padding:12px; text-align:center; transform:{{ cardTransform }}; opacity:{{ cardOpacity }}; transition:transform 2s cubic-bezier(.45,.02,.14,1), opacity 1.3s ease">
+          <div style="flex:1; border:1px solid rgba(138,106,70,.4); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:clamp(8px,1.8vw,16px); padding:clamp(14px,4vw,26px)">
+            <div style="font-size:clamp(9px,2vw,11px); letter-spacing:.44em; text-transform:uppercase; color:rgba(44,29,20,.6)">Save the date</div>
+            <div style="font-size:clamp(20px,4.6vw,30px); letter-spacing:.24em; text-transform:uppercase; line-height:1.2">Kato</div>
+            <div style="font-family:'Parisienne', cursive; font-size:clamp(20px,4.4vw,30px); color:#8A6A46; line-height:1">and</div>
+            <div style="font-size:clamp(20px,4.6vw,30px); letter-spacing:.24em; text-transform:uppercase; line-height:1.2">Siosaia</div>
+            <div style="width:44px; height:1px; background:rgba(138,106,70,.5); margin:clamp(3px,1vw,8px) 0"></div>
+            <div style="font-size:clamp(11px,2.4vw,14px); letter-spacing:.34em; text-transform:uppercase; color:rgba(44,29,20,.72)">09 &middot; 26 &middot; 2026</div>
+            <div style="font-size:clamp(9px,1.9vw,11px); letter-spacing:.32em; text-transform:uppercase; color:rgba(44,29,20,.48)">Springville, Utah</div>
+          </div>
+        </div>
+      </div>
+    <div style="position:absolute; left:0; right:0; top:0; height:{{ flapHeight }}; transform-origin:top center; transform:{{ flapTransform }}; z-index:{{ flapZ }}; opacity:{{ envelopeOpacity }}; transition:transform 1.15s cubic-bezier(.62,.02,.2,1), opacity 1s ease; backface-visibility:hidden">
+      <div style="position:absolute; inset:0; background:linear-gradient(180deg,#3A2618,#2C1D14); clip-path:polygon(0 0, 100% 0, 50% 100%)"></div>
+      <div style="position:absolute; left:0; top:0; height:48px; width:{{ laceLen }}; transform-origin:0 0; transform:{{ laceLeft }}">
+        <sc-if value="{{ isLace }}" hint-placeholder-val="{{ true }}">
+          <svg style="display:block; width:100%; height:48px; overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="laceA" patternUnits="userSpaceOnUse" patternTransform="scale(1.35)" width="32" height="36">
+              <path d="M0 1.6 H32" stroke="rgba(246,239,227,0.5)" stroke-width="1" fill="none"></path>
+              <path d="M0 4.4 H32" stroke="rgba(246,239,227,0.22)" stroke-width="0.6" fill="none"></path>
+              <g stroke="rgba(246,239,227,0.2)" stroke-width="0.5" fill="none">
+                <path d="M2 1.8 V4.2 M6 1.8 V4.2 M10 1.8 V4.2 M14 1.8 V4.2 M18 1.8 V4.2 M22 1.8 V4.2 M26 1.8 V4.2 M30 1.8 V4.2"></path>
+              </g>
+              <path d="M0 7 C 4 7, 6 9.6, 8 12.4 C 10.6 16, 13 18, 16 18 C 19 18, 21.4 16, 24 12.4 C 26 9.6, 28 7, 32 7" fill="none" stroke="rgba(246,239,227,0.45)" stroke-width="0.9"></path>
+              <path d="M0 10.6 C 3.6 10.6, 5.6 13, 7.6 15.6 C 10.2 19, 12.8 21, 16 21 C 19.2 21, 21.8 19, 24.4 15.6 C 26.4 13, 28.4 10.6, 32 10.6" fill="none" stroke="rgba(246,239,227,0.24)" stroke-width="0.6"></path>
+              <g stroke="rgba(246,239,227,0.16)" stroke-width="0.45" fill="none">
+                <path d="M16 18 V 24.6 M11.4 16.4 L13.4 22.4 M20.6 16.4 L18.6 22.4 M7.6 12.6 L10 18 M24.4 12.6 L22 18"></path>
+              </g>
+              <g stroke="rgba(246,239,227,0.34)" stroke-width="0.55" fill="none">
+                <path d="M16 24.8 l2.1 2.1 -2.1 2.1 -2.1 -2.1 Z"></path>
+                <path d="M6.6 18.4 l1.5 1.5 -1.5 1.5 -1.5 -1.5 Z"></path>
+                <path d="M25.4 18.4 l1.5 1.5 -1.5 1.5 -1.5 -1.5 Z"></path>
+              </g>
+              <g fill="rgba(246,239,227,0.3)">
+                <circle cx="16" cy="8.4" r="0.9"></circle>
+                <circle cx="0" cy="7" r="0.9"></circle>
+                <circle cx="32" cy="7" r="0.9"></circle>
+              </g>
+            </pattern></defs>
+            <rect x="0" y="0" width="100%" height="48" fill="url(#laceA)"></rect>
+          </svg>
+        </sc-if>
+        <sc-if value="{{ isFoil }}" hint-placeholder-val="{{ false }}">
+          <svg style="display:block; width:100%; height:26px; overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="foilA" patternUnits="userSpaceOnUse" patternTransform="scale(1.3)" width="34" height="26">
+              <path d="M0 1.4 H34" stroke="rgba(201,168,124,0.75)" stroke-width="1.3" fill="none"></path>
+              <path d="M0 5.2 H34" stroke="rgba(201,168,124,0.4)" stroke-width="0.7" fill="none"></path>
+              <path d="M17 7.6 l3.4 3.4 -3.4 3.4 -3.4 -3.4 Z" fill="rgba(201,168,124,0.5)" stroke="rgba(201,168,124,0.7)" stroke-width="0.5"></path>
+              <circle cx="4" cy="11" r="1" fill="rgba(201,168,124,0.45)"></circle>
+              <circle cx="30" cy="11" r="1" fill="rgba(201,168,124,0.45)"></circle>
+            </pattern></defs>
+            <rect x="0" y="0" width="100%" height="26" fill="url(#foilA)"></rect>
+          </svg>
+        </sc-if>
+        <sc-if value="{{ isDeckle }}" hint-placeholder-val="{{ false }}">
+          <svg style="display:block; width:100%; height:30px; overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="deckleA" patternUnits="userSpaceOnUse" patternTransform="scale(1.3)" width="46" height="30">
+              <path d="M0 0 H46 V9 C 40 13, 36 6, 30 11 C 24 16, 19 8, 13 12 C 8 15, 4 9, 0 12 Z" fill="rgba(240,230,212,.1)"></path>
+              <path d="M0 12 C 4 9, 8 15, 13 12 C 19 8, 24 16, 30 11 C 36 6, 40 13, 46 9" fill="none" stroke="rgba(240,230,212,.22)" stroke-width="0.8"></path>
+              <path d="M0 14.5 C 4 11.5, 8 17.5, 13 14.5 C 19 10.5, 24 18.5, 30 13.5 C 36 8.5, 40 15.5, 46 11.5" fill="none" stroke="rgba(38,24,14,.35)" stroke-width="1"></path>
+            </pattern></defs>
+            <rect x="0" y="0" width="100%" height="30" fill="url(#deckleA)"></rect>
+          </svg>
+        </sc-if>
+      </div>
+      <div style="position:absolute; right:0; top:0; height:48px; width:{{ laceLen }}; transform-origin:100% 0; transform:{{ laceRight }}">
+        <sc-if value="{{ isLace }}" hint-placeholder-val="{{ true }}">
+          <svg style="display:block; width:100%; height:48px; overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="laceB" patternUnits="userSpaceOnUse" patternTransform="scale(1.35)" width="32" height="36">
+              <path d="M0 1.6 H32" stroke="rgba(246,239,227,0.5)" stroke-width="1" fill="none"></path>
+              <path d="M0 4.4 H32" stroke="rgba(246,239,227,0.22)" stroke-width="0.6" fill="none"></path>
+              <g stroke="rgba(246,239,227,0.2)" stroke-width="0.5" fill="none">
+                <path d="M2 1.8 V4.2 M6 1.8 V4.2 M10 1.8 V4.2 M14 1.8 V4.2 M18 1.8 V4.2 M22 1.8 V4.2 M26 1.8 V4.2 M30 1.8 V4.2"></path>
+              </g>
+              <path d="M0 7 C 4 7, 6 9.6, 8 12.4 C 10.6 16, 13 18, 16 18 C 19 18, 21.4 16, 24 12.4 C 26 9.6, 28 7, 32 7" fill="none" stroke="rgba(246,239,227,0.45)" stroke-width="0.9"></path>
+              <path d="M0 10.6 C 3.6 10.6, 5.6 13, 7.6 15.6 C 10.2 19, 12.8 21, 16 21 C 19.2 21, 21.8 19, 24.4 15.6 C 26.4 13, 28.4 10.6, 32 10.6" fill="none" stroke="rgba(246,239,227,0.24)" stroke-width="0.6"></path>
+              <g stroke="rgba(246,239,227,0.16)" stroke-width="0.45" fill="none">
+                <path d="M16 18 V 24.6 M11.4 16.4 L13.4 22.4 M20.6 16.4 L18.6 22.4 M7.6 12.6 L10 18 M24.4 12.6 L22 18"></path>
+              </g>
+              <g stroke="rgba(246,239,227,0.34)" stroke-width="0.55" fill="none">
+                <path d="M16 24.8 l2.1 2.1 -2.1 2.1 -2.1 -2.1 Z"></path>
+                <path d="M6.6 18.4 l1.5 1.5 -1.5 1.5 -1.5 -1.5 Z"></path>
+                <path d="M25.4 18.4 l1.5 1.5 -1.5 1.5 -1.5 -1.5 Z"></path>
+              </g>
+              <g fill="rgba(246,239,227,0.3)">
+                <circle cx="16" cy="8.4" r="0.9"></circle>
+                <circle cx="0" cy="7" r="0.9"></circle>
+                <circle cx="32" cy="7" r="0.9"></circle>
+              </g>
+            </pattern></defs>
+            <rect x="0" y="0" width="100%" height="48" fill="url(#laceB)"></rect>
+          </svg>
+        </sc-if>
+        <sc-if value="{{ isFoil }}" hint-placeholder-val="{{ false }}">
+          <svg style="display:block; width:100%; height:26px; overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="foilB" patternUnits="userSpaceOnUse" patternTransform="scale(1.3)" width="34" height="26">
+              <path d="M0 1.4 H34" stroke="rgba(201,168,124,0.75)" stroke-width="1.3" fill="none"></path>
+              <path d="M0 5.2 H34" stroke="rgba(201,168,124,0.4)" stroke-width="0.7" fill="none"></path>
+              <path d="M17 7.6 l3.4 3.4 -3.4 3.4 -3.4 -3.4 Z" fill="rgba(201,168,124,0.5)" stroke="rgba(201,168,124,0.7)" stroke-width="0.5"></path>
+              <circle cx="4" cy="11" r="1" fill="rgba(201,168,124,0.45)"></circle>
+              <circle cx="30" cy="11" r="1" fill="rgba(201,168,124,0.45)"></circle>
+            </pattern></defs>
+            <rect x="0" y="0" width="100%" height="26" fill="url(#foilB)"></rect>
+          </svg>
+        </sc-if>
+        <sc-if value="{{ isDeckle }}" hint-placeholder-val="{{ false }}">
+          <svg style="display:block; width:100%; height:30px; overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="deckleB" patternUnits="userSpaceOnUse" patternTransform="scale(1.3)" width="46" height="30">
+              <path d="M0 0 H46 V9 C 40 13, 36 6, 30 11 C 24 16, 19 8, 13 12 C 8 15, 4 9, 0 12 Z" fill="rgba(240,230,212,.1)"></path>
+              <path d="M0 12 C 4 9, 8 15, 13 12 C 19 8, 24 16, 30 11 C 36 6, 40 13, 46 9" fill="none" stroke="rgba(240,230,212,.22)" stroke-width="0.8"></path>
+              <path d="M0 14.5 C 4 11.5, 8 17.5, 13 14.5 C 19 10.5, 24 18.5, 30 13.5 C 36 8.5, 40 15.5, 46 11.5" fill="none" stroke="rgba(38,24,14,.35)" stroke-width="1"></path>
+            </pattern></defs>
+            <rect x="0" y="0" width="100%" height="30" fill="url(#deckleB)"></rect>
+          </svg>
+        </sc-if>
+      </div>
+    </div>
+    <div style="position:absolute; left:50%; top:{{ sealTop }}; transform:translate(-50%,-50%); width:clamp(108px,17vw,170px); aspect-ratio:.84/1; border-radius:50%; background:radial-gradient(circle at 38% 28%, #FCF8F0, #EBE1CF 58%, #D8C9B1); box-shadow:0 12px 30px rgba(0,0,0,.5), inset 0 -5px 12px rgba(120,95,64,.15); z-index:{{ sealZ }}; opacity:{{ sealOpacity }}; transition:opacity .6s ease; display:flex; align-items:center; justify-content:center">
+      <div style="width:80%; height:82%; border:1px solid rgba(124,95,63,.3); border-radius:50%; display:flex; align-items:center; justify-content:center">
+        <div style="font-family:'Parisienne', cursive; font-size:clamp(24px,3.8vw,34px); color:#8A6A46; line-height:1">K&amp;S</div>
+      </div>
+    </div>
+    <div style="position:absolute; left:0; right:0; bottom:9%; text-align:center; opacity:{{ hintOpacity }}; transition:opacity .6s ease; font-size:12px; letter-spacing:.36em; text-transform:uppercase; color:rgba(247,241,230,.72)">Tap to open</div>
+  </div>
+
+  <section style="min-height:100vh; display:grid; grid-template-rows:1fr auto; padding:48px 24px 32px; position:relative; background:radial-gradient(120% 80% at 50% 0%, #3A2618 0%, #2C1D14 60%, #241710 100%)">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:26px; animation:riseIn 1.4s ease both">
+      <div style="display:flex; flex-direction:column; align-items:center; gap:12px">
+        <h1 style="margin:0; font-weight:400; font-size:clamp(34px,7vw,78px); line-height:1.05; letter-spacing:.14em; text-transform:uppercase">Kato Haupeakui</h1>
+        <div style="font-family:'Parisienne', cursive; font-size:clamp(16px,2.6vw,24px); color:rgba(239,230,217,.8); line-height:1.4">daughter of the late Holai&#699;vaiola &amp; Malia Haupeakui</div>
+      </div>
+      <div style="font-family:'Parisienne', cursive; font-size:clamp(30px,5.4vw,52px); line-height:1; color:#C9A87C">and</div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:12px">
+        <h1 style="margin:0; font-weight:400; font-size:clamp(34px,7vw,78px); line-height:1.05; letter-spacing:.14em; text-transform:uppercase">Siosaia Fonua</h1>
+        <div style="font-family:'Parisienne', cursive; font-size:clamp(16px,2.6vw,24px); color:rgba(239,230,217,.8); line-height:1.4">son of the late Hilamani &amp; Lolohea Fonua</div>
+      </div>
+      <p style="margin:6px 0 0; max-width:520px; font-size:clamp(13px,2vw,16px); line-height:1.9; letter-spacing:.22em; text-transform:uppercase; color:rgba(239,230,217,.72); text-wrap:pretty">joyfully invite you to celebrate their marriage</p>
+      <div style="width:88px; height:1px; background:rgba(239,230,217,.35); margin:8px 0 0"></div>
+      <div style="font-size:clamp(15px,2.4vw,19px); letter-spacing:.4em; text-transform:uppercase; color:rgba(239,230,217,.8)">09 &middot; 26 &middot; 2026</div>
+      <div style="font-size:clamp(13px,2vw,15px); letter-spacing:.3em; text-transform:uppercase; color:rgba(239,230,217,.55)">Springville, Utah</div>
+    </div>
+    <div style="display:flex; flex-direction:column; align-items:center; gap:10px; padding-top:40px; animation:fadeIn 2.6s ease both">
+      <div style="width:1px; height:44px; background:linear-gradient(180deg, rgba(239,230,217,.55), transparent); animation:bob 2.6s ease-in-out infinite"></div>
+    </div>
+  </section>
+
+
+  <section style="position:relative; height:min(92vh,860px); overflow:hidden">
+    <img src="assets/couple-gallery.jpg" alt="Kato and Siosaia at the Springville Art Museum" style="width:100%; height:100%; object-fit:cover; object-position:50% 50%; display:block" />
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(44,29,20,.96) 0%, rgba(44,29,20,.5) 14%, rgba(44,29,20,0) 34%, rgba(44,29,20,0) 62%, rgba(44,29,20,.55) 84%, rgba(44,29,20,.98) 100%)"></div>
+  </section>
+
+  <section style="padding:clamp(56px,9vw,96px) 24px; background:#241710; border-top:1px solid rgba(239,230,217,.09); border-bottom:1px solid rgba(239,230,217,.09)">
+    <div style="max-width:900px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:38px">
+      <div style="font-size:12px; letter-spacing:.4em; text-transform:uppercase; color:#C9A87C">Until we celebrate</div>
+      <div style="display:grid; grid-template-columns:repeat(4, minmax(64px,1fr)); gap:clamp(10px,3vw,40px); width:100%; max-width:660px">
+        <div style="display:flex; flex-direction:column; align-items:center; gap:10px">
+          <div style="font-size:clamp(34px,7vw,64px); line-height:1; font-weight:300">{{ days }}</div>
+          <div style="font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:rgba(239,230,217,.55)">Days</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; gap:10px">
+          <div style="font-size:clamp(34px,7vw,64px); line-height:1; font-weight:300">{{ hours }}</div>
+          <div style="font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:rgba(239,230,217,.55)">Hours</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; gap:10px">
+          <div style="font-size:clamp(34px,7vw,64px); line-height:1; font-weight:300">{{ minutes }}</div>
+          <div style="font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:rgba(239,230,217,.55)">Minutes</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; gap:10px">
+          <div style="font-size:clamp(34px,7vw,64px); line-height:1; font-weight:300">{{ seconds }}</div>
+          <div style="font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:rgba(239,230,217,.55)">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(72px,12vw,140px) 24px">
+    <div style="max-width:1040px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:clamp(40px,6vw,80px); align-items:start">
+      <div style="display:flex; flex-direction:column; gap:22px">
+        <div style="font-size:12px; letter-spacing:.4em; text-transform:uppercase; color:#C9A87C">When</div>
+        <div style="font-size:clamp(30px,5vw,46px); letter-spacing:.1em; font-weight:400">Saturday</div>
+        <div style="font-size:clamp(18px,2.6vw,22px); letter-spacing:.24em; text-transform:uppercase; color:rgba(239,230,217,.8)">September 26, 2026</div>
+        <div style="height:1px; background:rgba(239,230,217,.16)"></div>
+        <div style="font-size:clamp(17px,2.4vw,20px); letter-spacing:.2em; text-transform:uppercase">6:00 PM &mdash; Reception</div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:22px">
+        <div style="font-size:12px; letter-spacing:.4em; text-transform:uppercase; color:#C9A87C">Where</div>
+        <div style="font-size:clamp(30px,5vw,46px); letter-spacing:.06em; font-weight:400; line-height:1.15">Springville<br />Art Museum</div>
+        <div style="font-size:17px; line-height:1.8; color:rgba(239,230,217,.75)">126 E 400 S<br />Springville, UT 84663</div>
+        <a href="https://maps.google.com/?q=Springville+Art+Museum,+126+E+400+S,+Springville,+UT+84663" target="_blank" rel="noopener" style="align-self:start; margin-top:6px; padding:14px 26px; border:1px solid rgba(239,230,217,.4); font-size:12px; letter-spacing:.28em; text-transform:uppercase" style-hover="border-color:#C9A87C; background:rgba(201,168,124,.1)">View the map</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="position:relative; height:min(88vh,820px); overflow:hidden">
+    <img src="assets/couple-garden.jpg" alt="Kato and Siosaia" style="width:100%; height:100%; object-fit:cover; object-position:50% 50%; display:block" />
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(44,29,20,.96) 0%, rgba(44,29,20,.5) 14%, rgba(44,29,20,0) 34%, rgba(44,29,20,0) 62%, rgba(44,29,20,.55) 84%, rgba(44,29,20,.98) 100%)"></div>
+  </section>
+
+  <footer style="border-top:1px solid rgba(239,230,217,.09); padding:clamp(56px,9vw,96px) 24px; display:flex; flex-direction:column; align-items:center; gap:18px; text-align:center">
+    <div style="font-family:'Parisienne', cursive; font-size:clamp(40px,7vw,64px); color:#C9A87C">K &amp; S</div>
+    <div style="font-size:11px; letter-spacing:.34em; text-transform:uppercase; color:rgba(239,230,217,.45)">09 &middot; 26 &middot; 2026 &nbsp;&middot;&nbsp; Springville, Utah</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showIntro&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;flapEdge&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Lace&quot;,&quot;Gold rule&quot;,&quot;Deckle edge&quot;,&quot;None&quot;],&quot;default&quot;:&quot;Lace&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { d: '—', h: '—', m: '—', s: '—', stage: 0 };
+  open = () => {
+    if (this.state.stage !== 0) return;
+    this.setState({ stage: 1 });
+    this.t1 = setTimeout(() => this.setState({ stage: 2 }), 950);
+    this.t2 = setTimeout(() => this.setState({ stage: 3 }), 2900);
+    this.t3 = setTimeout(() => {
+      this.setState({ stage: 4 });
+      document.body.style.overflow = '';
+    }, 4800);
+  };
+  measure = () => this.setState({ vw: window.innerWidth, vh: window.innerHeight });
+  componentDidMount() {
+    if (this.props.showIntro !== false) document.body.style.overflow = 'hidden';
+    this.measure();
+    window.addEventListener('resize', this.measure);
+    this.tick();
+    this.timer = setInterval(() => this.tick(), 1000);
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+    window.removeEventListener('resize', this.measure);
+    [this.t1, this.t2, this.t3].forEach(clearTimeout);
+    document.body.style.overflow = '';
+  }
+  tick() {
+    const target = new Date(2026, 8, 26, 18, 0, 0).getTime();
+    let diff = Math.max(0, target - Date.now());
+    const day = 86400000;
+    const d = Math.floor(diff / day); diff -= d * day;
+    const h = Math.floor(diff / 3600000); diff -= h * 3600000;
+    const m = Math.floor(diff / 60000); diff -= m * 60000;
+    const s = Math.floor(diff / 1000);
+    const p = n => String(n).padStart(2, '0');
+    this.setState({ d: String(d), h: p(h), m: p(m), s: p(s) });
+  }
+  renderVals() {
+    const s = this.state.stage;
+    const off = this.props.showIntro === false;
+    const vw = this.state.vw || 1200, vh = this.state.vh || 800;
+    const flapH = Math.round(vh * 0.6);
+    const half = vw / 2;
+    const ang = Math.atan2(flapH, half) * 180 / Math.PI;
+    const len = Math.round(Math.hypot(half, flapH));
+    return {
+      isLace: (this.props.flapEdge ?? 'Lace') === 'Lace',
+      isFoil: this.props.flapEdge === 'Gold rule',
+      isDeckle: this.props.flapEdge === 'Deckle edge',
+      flapHeight: flapH + 'px',
+      sealTop: flapH + 'px',
+      laceLen: len + 'px',
+      laceLeft: 'rotate(' + ang.toFixed(2) + 'deg)',
+      laceRight: 'rotate(' + (-ang).toFixed(2) + 'deg)',
+      days: this.state.d, hours: this.state.h, minutes: this.state.m, seconds: this.state.s,
+      openEnvelope: this.open,
+      introDisplay: off || s === 4 ? 'none' : 'flex',
+      introOpacity: s >= 3 ? 0 : 1,
+      envelopeOpacity: s >= 3 ? 0 : 1,
+      flapTransform: s >= 1 ? 'rotateX(-172deg)' : 'rotateX(0deg)',
+      flapZ: s >= 1 ? 1 : 6,
+      cardClip: s >= 3 ? 'polygon(0% -30%, 100% -30%, 100% 130%, 0% 130%)'
+        : s >= 2 ? 'polygon(0% -30%, 100% -30%, 100% 130%, 0% 130%)'
+        : s >= 1 ? 'polygon(0% ' + flapH + 'px, 100% ' + flapH + 'px, 100% 130%, 0% 130%)'
+        : 'polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%)',
+      sealZ: s >= 1 ? 2 : 8,
+      sealOpacity: s >= 1 ? 0 : 1,
+      cardTransform: s >= 3 ? 'translate(-50%,-50%) scale(2.6)'
+        : s >= 2 ? 'translate(-50%,-50%) scale(1)'
+        : 'translate(-50%,60%) scale(.94)',
+      cardOpacity: s >= 3 ? 0 : 1,
+      hintOpacity: s === 0 ? 1 : 0
+    };
+  }
+}
+</script>
+</body>
+</html>
